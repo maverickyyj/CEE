@@ -1,0 +1,2 @@
+best_epochs test_AP test_1-HL test_1-RL test_AUC test_1-OE test_1-Cov test_macro_AUC test_macro_F1 test_micro_F1 beta alpha gamma sigma eta label_graph_topk sample_graph_topk
+90|74|68|92|61|74|55|73|87|84 0.5150+0.0110 0.9887+0.0002 0.9394+0.0035 0.9414+0.0036 0.6003+0.0201 0.8552+0.0090 0.8798+0.0089 0.1074+0.0055 0.3738+0.0120 10.0 0.1 0.1 1.0 1.0 5 5
